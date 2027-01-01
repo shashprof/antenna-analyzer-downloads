@@ -2,9 +2,17 @@
 
 A Windows app that measures antennas with a NanoVNA V2 (SAA2) and plots radiation patterns with an Arduino turntable.
 
-[![Download for Windows (.exe)](download-button.svg)](https://github.com/shashprof/antenna-analyzer-downloads/raw/main/AntennaAnalyzerShashi-Setup-1.1.1.exe)
+[![Download for Windows (.exe)](download-button.svg)](https://github.com/shashprof/antenna-analyzer-downloads/raw/main/AntennaAnalyzerShashi-Setup-1.2.0.exe)
 
-Version 1.1.1, 98 MB. The download starts when you click the button.
+Version 1.2.0, 98 MB. The download starts when you click the button.
+
+## What it does
+
+- Shows up to 6 charts at once, including VSWR, impedance, Smith chart, S11 and S21
+- Guides you through calibration, which you should do before relying on any readings
+- Finds cable length and faults (TDR), and analyses antennas and filters
+- Opens and saves Touchstone files (.s1p and .s2p)
+- Measures 360° radiation patterns with the turntable
 
 ## Trial and licence
 
@@ -16,4 +24,4 @@ Windows may show "Windows protected your PC" because the installer is not code-s
 
 To check your download, compare its SHA-256 hash:
 
-    53eea05bc74411d22c40780c32571abbd994001ed0edc400cad4ea2cfea77384
+    4c06cbd8ad4561f30334d7e3ac132172fa6e886ac0905d5022e7bfde10e549fc
